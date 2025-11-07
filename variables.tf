@@ -13,6 +13,7 @@ variable enabled {
 variable location {
   type        = string
   description = "(Required) The location where the resource group should be created. For a list of all Azure locations, please consult this link or run az account list-locations --output table."
+  default     = "NorthWest South Africa"
 }
 
 variable resource_group {
